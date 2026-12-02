@@ -1,0 +1,93 @@
+# Dependency and release archives
+*.tar
+*.tar.gz
+*.tgz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+*.zip
+
+# Local dependency installations used by ./config
+/charm
+/charm-[0-9]*/
+/fftw
+/tcl
+/tcl-threaded
+/tcl[0-9]*/
+
+# Build directories created by ./config <arch>[.comment]
+/Linux-*/
+/MacOS-*/
+/MacOSX-*/
+/CRAY-*/
+/Win64-*/
+/Cygwin/
+/Cygwin.*/
+/Cygwin-*/
+/build/
+/lib/abf_integrate/abf_integrate
+
+# C/C++, CUDA and HIP compiler outputs
+*.o
+*.obj
+*.d
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.dSYM/
+*.cubin
+*.fatbin
+*.hsaco
+compile_commands.json
+
+# Trajectories, restart checkpoints and Colvars run output
+*.dcd
+*.xst
+*.restart.coor
+*.restart.vel
+*.restart.xsc
+*.colvars.traj
+*.colvars.state
+*.BAK
+*.old
+
+# Logs, scheduler output and profiling data
+*.log
+slurm-*.out
+*.nsys-rep
+*.ncu-rep
+gmon.out
+core.[0-9]*
+
+# Generated NAMD User's Guide files (ug/Makefile)
+/ug/ug/
+/ug/ug.pdf
+/ug/ug.ps
+/ug/ug.dvi
+/ug/*.aux
+/ug/*.bbl
+/ug/*.blg
+/ug/*.idx
+/ug/*.ilg
+/ug/*.ind
+/ug/*.lof
+/ug/*.toc
+/ug/namd_version.tex
+/ug/psfgen_macros.tex
+/ug/ug_psfgen.tex
+
+# Local editor settings, caches and temporary files
+.idea/
+.vscode/
+.cache/
+__pycache__/
+*.pyc
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
